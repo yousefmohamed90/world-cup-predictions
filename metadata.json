@@ -1,0 +1,6 @@
+{
+  "name": "World Cup 2026 Prediction Simulator",
+  "description": "An interactive, high-fidelity simulator for predicting the 2026 World Cup groups and knockout phases, featuring direct dropdown position picking for groups, customizable matches, realistic auto-simulation, shareable brackets, and server-side AI analyst reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
